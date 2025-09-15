@@ -1,0 +1,44 @@
+#include <iostream>
+#include <string>
+
+void task_1() {  
+    std::cout << " hello_world " << std::endl;
+}
+void task_2() {
+    int x = 5;
+    std::cout << "x =" << x << std::endl;
+}
+void task_3() {
+    int age;
+    
+    std::cout << "Enter your age:";
+    std::cin >> age;
+    
+    std::cout << "Your age is " << age << std::endl;
+}
+void task_4() {
+    
+    int a;
+    int b;
+    
+    std::cout << "Enter some number:" << std::endl;
+    std::cin >> a, b;
+    std::cout << "a + b = " << a+b << std::endl;
+}
+void task_5() {
+    int r;
+    double pi = 3.14;
+    std::cout << "Enter some r: " << std::endl;
+}
+
+
+
+int main(){
+    task_1();
+    task_2();
+    task_3();
+    task_4();
+    task_5();
+    
+    return 0;
+}
